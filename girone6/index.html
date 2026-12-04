@@ -1,6 +1,5 @@
 <!DOCTYPE html>
-<html lang="it"><head>
-<meta http-equiv="refresh" content="60"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Orrificante Christmas Tabellone</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Creepster&family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
 <style id="css">
@@ -192,4 +191,8 @@ Promise.all([cu('artifact'),cu('user')]).then(async([a,u])=>{art=a;let own=null;
 if(true){setRO();return}
 if(a){status('Pronto · si salva per tutti','ok')}else{try{const l=JSON.parse(localStorage.getItem('oc-torneo')||'null');if(l&&l.sc){st=l;st.aw=st.aw||{};fill();update()}}catch(e){}status('Salvato solo su questo dispositivo','wait')}});
 }
-</script></body></html>
+</script><style>#agg{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;align-items:center;gap:8px;padding:12px 20px;border:2px solid #151515;border-radius:999px;background:#ffd84a;color:#151515;font:800 20px/1 'Barlow Condensed',sans-serif;letter-spacing:1px;text-transform:uppercase;box-shadow:0 6px 20px #000a;cursor:pointer}
+#agg:active{transform:scale(.96)}#agg svg{width:20px;height:20px}#agg.go svg{animation:aggr .8s linear infinite}@keyframes aggr{to{transform:rotate(360deg)}}</style>
+<button id="agg" type="button" onclick="aggiorna()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg>Aggiorna</button>
+<script>function aggiorna(){document.getElementById('agg').classList.add('go');location.replace(location.pathname+'?t='+Date.now())}setInterval(aggiorna,60000)</script>
+</body></html>
